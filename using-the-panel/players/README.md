@@ -8,7 +8,7 @@ A row of every player currently connected, shown with their avatar. Click any pl
 
 ## All players
 
-A searchable, paginated table of every known player — online or not — showing their current status (Online, or Last seen at a given date), whether they're one of your favorites, and a link to their profile.
+A paginated table of every known player — online or not — showing their current status (Online, or Last seen at a given date), whether they're one of your favorites, and a link to their profile.
 
 Click the star next to a player to add or remove them from your favorites, so you can find them again quickly later.
 

@@ -2,6 +2,8 @@
 
 Click any player from the [Players](README.md) page to open their profile. The profile is organized into tabs, and some tabs only show information while the player is online.
 
+If your account has permission and the player is online, a **Spectate** button in the header lets you jump into spectator mode following that player directly, without leaving your own game session's state behind — NexusPanel restores you to exactly where you were afterward, even if the server restarts while you're spectating.
+
 ## General
 
 - **Identity** — when they first played, when they were last seen, total play time, and every username they've been known by (useful if a player has changed their Minecraft name).
@@ -32,7 +34,7 @@ Actions are only available while the player is online.
 
 ## Watch
 
-Subscribe to notifications for this specific player — get notified when they join, leave, change worlds, die, start a PvP fight, get sanctioned, or change their username. See [Notifications](../notifications.md) for where these alerts show up.
+Subscribe to notifications for this specific player — get notified when they join, leave, change worlds, die, start a PvP fight, or change their username. See [Notifications](../notifications.md) for where these alerts show up.
 
 ## Intelligence
 

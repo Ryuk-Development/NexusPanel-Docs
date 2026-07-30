@@ -8,7 +8,7 @@ At the top of the page, a pulsing indicator shows whether your server is online 
 
 ## Quick Actions
 
-A row of shortcuts to the pages you'll use most often — Console, Players, Create User, and Audit. Each shortcut only appears if your account has permission to use it.
+A row of shortcuts to the pages you'll use most often — **Open Console**, **View Players**, **Create User**, and **View Audit**. Each shortcut only appears if your account has permission to use it.
 
 ## Metrics
 

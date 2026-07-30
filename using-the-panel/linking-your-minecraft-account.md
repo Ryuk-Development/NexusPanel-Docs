@@ -20,4 +20,4 @@ Typing `/nexus` with no argument shows your current link status, your assigned r
 
 If your account is already linked, **My Account** shows the linked player's name and avatar, along with an **Unlink this account** button. Unlinking asks for confirmation before it takes effect.
 
-Next: [Notifications](notifications.md)
+Next: [Changing Your Password](changing-your-password.md)

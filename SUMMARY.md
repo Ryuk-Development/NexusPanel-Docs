@@ -18,6 +18,7 @@
 * [Audit Log](using-the-panel/audit-log.md)
 * [Creating Panel Accounts](using-the-panel/creating-panel-accounts.md)
 * [Linking Your Minecraft Account](using-the-panel/linking-your-minecraft-account.md)
+* [Changing Your Password](using-the-panel/changing-your-password.md)
 * [Notifications](using-the-panel/notifications.md)
 
 ## Troubleshooting
