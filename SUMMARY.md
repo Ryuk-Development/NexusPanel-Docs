@@ -4,8 +4,7 @@
 
 ## Getting Started
 
-* [Installation on Standard Minecraft Hosting](getting-started/installation-standard-hosting.md)
-* [Installation on a VPS](getting-started/installation-vps.md)
+* [Installation](getting-started/installation.md)
 * [First Launch & Admin Credentials](getting-started/first-launch.md)
 * [Configuration](getting-started/configuration.md)
 

@@ -12,4 +12,3 @@ If your account has permission to do so, you can create additional NexusPanel ac
 
 Once created, you'll see the new account's username and ID — this is your only confirmation screen, so note anything you need before navigating away.
 
-Next: [Linking Your Minecraft Account](linking-your-minecraft-account.md)

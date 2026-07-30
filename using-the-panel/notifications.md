@@ -6,4 +6,3 @@ Notifications are grouped by date — Today, Yesterday, and Older — with unrea
 
 If you're not currently watching any player, this page will simply be empty — set up a watch from a player's profile to start receiving alerts here.
 
-Next: [Common Issues](../troubleshooting/common-issues.md)

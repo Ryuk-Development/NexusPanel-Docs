@@ -27,4 +27,3 @@ A compact grid with your server's CPU usage, maximum allocated memory, uptime, M
 
 If your account has permission to view the [Audit Log](audit-log.md), the Dashboard also shows the five most recent administrative actions taken on your server — who did what, and when — with a link to see the full log.
 
-Next: [Console](console.md)

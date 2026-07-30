@@ -12,4 +12,3 @@ A paginated table of every known player — online or not — showing their curr
 
 Click the star next to a player to add or remove them from your favorites, so you can find them again quickly later.
 
-Next: [Player Profile](player-profile.md)

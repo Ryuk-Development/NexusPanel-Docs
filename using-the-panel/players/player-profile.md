@@ -40,4 +40,3 @@ Subscribe to notifications for this specific player — get notified when they j
 
 If your account has the relevant permission, this tab shows the Player Intelligence Center — a summary of behavioral signals for this player, built entirely from real activity already tracked elsewhere in the panel.
 
-Next: [Audit Log](../audit-log.md)

@@ -20,4 +20,3 @@ Each row shows the date, the account that performed the action, the action itsel
 The Audit Log is append-only — entries can never be edited or deleted, by anyone, from anywhere in the panel.
 {% endhint %}
 
-Next: [Creating Panel Accounts](creating-panel-accounts.md)

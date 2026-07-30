@@ -18,4 +18,3 @@ If your account has permission to execute console commands, a command box is ava
 Every command executed from the Console is recorded in the [Audit Log](audit-log.md), along with who ran it.
 {% endhint %}
 
-Next: [Players](players/README.md)
