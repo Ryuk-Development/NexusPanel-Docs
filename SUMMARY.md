@@ -11,7 +11,9 @@
 ## Using the Panel
 
 * [Dashboard](using-the-panel/dashboard.md)
+* [Monitoring](using-the-panel/monitoring.md)
 * [Console](using-the-panel/console.md)
+* [Backups](using-the-panel/backups.md)
 * [Players](using-the-panel/players/README.md)
     * [Player Profile](using-the-panel/players/player-profile.md)
 * [Audit Log](using-the-panel/audit-log.md)

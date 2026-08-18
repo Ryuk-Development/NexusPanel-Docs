@@ -1,6 +1,6 @@
 # Welcome to NexusPanel
 
-NexusPanel is a web control panel for your Paper Minecraft server. It runs inside your server as a plugin and gives you a live dashboard, an in-browser console, player management tools, and an audit trail of every administrative action — all from a browser, without needing to touch the game itself.
+NexusPanel is a web control panel for your Paper Minecraft server. It runs inside your server as a plugin and gives you a live dashboard with historized performance monitoring, an in-browser console, player management tools, local backups (manual or scheduled), and an audit trail of every administrative action — all from a browser, without needing to touch the game itself.
 
 This documentation covers everything you need to install NexusPanel, configure it for your hosting setup, and use every page of the panel.
 
