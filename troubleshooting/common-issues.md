@@ -14,6 +14,10 @@ Check, in this order:
 
 Open your browser's developer console (F12) and look for a network or Content-Security-Policy error. This is almost always caused by a misconfigured reverse proxy — missing headers for the Console page's WebSocket connection is the most frequent cause. See [Installation](../getting-started/installation.md) for the required Nginx headers.
 
+## The File Manager says "No root configured"
+
+This is expected on a fresh install — no folder is exposed until you explicitly configure one. See [Configuration: File Manager roots](../getting-started/configuration.md#file-manager-roots) for the exact `config.yml` syntax. A common mistake: `config.yml` ships with `roots: {}` and a commented-out example below it — commented lines (starting with `#`) are ignored, so you need to replace `roots: {}` with real, uncommented entries, then restart your server.
+
 ## Lost the administrator password
 
 The password generated on first launch is only ever shown once (see [First Launch & Admin Credentials](../getting-started/first-launch.md)), but it stays readable afterwards in `logs/latest.log` and its rotated archives, as long as your server hasn't already purged them through normal log rotation.
